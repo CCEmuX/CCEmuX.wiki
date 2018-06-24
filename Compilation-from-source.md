@@ -6,7 +6,7 @@ Compiling CCEmuX from Java source code is extremely simple.
 
 3. Open the extracted folder.
 
-4. Windows users, hold your left hand shift key and right click in file explorer, then select PowerShell (or command prompt if that's what your file explorer gives you). macOS users, go to your Applications folder, into your Utilities folder and open your terminal. Linux users and macOS, I expect at this point you know how to use your terminals, you are after all building a programming based computer emulator. Tsk.
+4. Windows users, hold your left hand shift key and right click in file explorer, then select PowerShell (or command prompt if that's what your file explorer gives you). macOS users, go to your Applications folder, into your Utilities folder and open your terminal. Linux users and macOS users, I expect at this point you know how to use your terminals, you are after all building a programming based computer emulator. Tsk.
 
 5. type `./gradlew build` and wait for the build to succeed.
 
